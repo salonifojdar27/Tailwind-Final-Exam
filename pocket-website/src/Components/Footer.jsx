@@ -6,7 +6,7 @@ const Footer = () => {
     <footer className="mt-20 border-t border-gray-200 bg-white">
       <div className="max-w-7xl mx-auto px-6 py-16">
 
-        {/* -------- TOP: LOGO + QR -------- */}
+        {/*TOP: LOGO + QR*/}
         <div className="flex flex-col md:flex-row justify-between">
           {/* LEFT SIDE */}
           <div>
@@ -44,14 +44,8 @@ const Footer = () => {
 
         {/* -------- LINE -------- */}
         <div className="mt-14 border-t border-gray-200"></div>
-
-        {/* ===========================
-            PERFECT RESPONSIVE (640 + 768)
-           =========================== */}
-
+        
         <div className="mt-8 flex flex-col md:flex-row md:items-center md:justify-between">
-
-          {/* MOBILE FIRST → INPUT ALWAYS ABOVE COPYRIGHT */}
           <div className="order-1 md:order-2 flex justify-center md:justify-end">
             <div className="flex items-center gap-3">
               <input

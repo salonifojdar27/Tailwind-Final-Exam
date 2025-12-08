@@ -5,7 +5,7 @@ const TipsSection = () => {
     <section className="bg-black py-1 px-4">
       <div className="relative flex items-center justify-center">
 
-        {/* Outer circle wrapper */}
+        {/* Outer circle */}
         <div className="relative w-[480px] h-[480px] flex items-center justify-center">
 
           {/* Circle border */}
